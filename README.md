@@ -1,16 +1,16 @@
-## Hi there 👋
+# `73veab`
 
-<!--
-**73veab/73veab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> `sudo build --quietly`
 
-Here are some ideas to get you started:
+```bash
+while (alive) {
+    learn();
+    build();
+    debug();
+    repeat();
+}
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Status:** `under_construction.exe`
+
+*Less noise. More commits.*
